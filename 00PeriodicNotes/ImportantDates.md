@@ -1,6 +1,6 @@
 - Birthday
   - icon:: 🎂
-  - date:: 2026-12-05
+  - date:: 2027-12-05
   - type:: Personal
 
 - Japan Trip
